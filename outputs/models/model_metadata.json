@@ -1,0 +1,155 @@
+{
+  "project_title": "Online Shopping Purchase Intention Prediction and Customer Behaviour Analysis Using Machine Learning",
+  "selected_model_name": "Logistic Regression (Default)",
+  "selection_metric": "5-Fold Stratified Cross-Validation F1-Score (Positive Class = 'High')",
+  "random_seed": 42,
+  "train_test_split": {
+    "train_proportion": -999.0,
+    "test_proportion": 1000,
+    "stratified": true
+  },
+  "cv_folds": 5,
+  "best_hyperparameters": "{'C': 1.0, 'penalty': 'l2', 'class_weight': None, 'solver': 'lbfgs'}",
+  "cross_validation_metrics": {
+    "cv_f1_mean": 0.768,
+    "cv_f1_std": 0.005,
+    "cv_roc_auc_mean": 0.8453,
+    "cv_accuracy_mean": 0.7647,
+    "cv_precision_mean": 0.7701,
+    "cv_recall_mean": 0.766
+  },
+  "test_set_metrics": {
+    "test_accuracy": 0.767,
+    "test_precision": 0.7674,
+    "test_recall": 0.778,
+    "test_f1": 0.7727,
+    "test_roc_auc": 0.8516,
+    "confusion_matrix": [
+      [
+        371,
+        120
+      ],
+      [
+        113,
+        396
+      ]
+    ],
+    "tn": 371,
+    "fp": 120,
+    "fn": 113,
+    "tp": 396,
+    "classification_report": {
+      "Low": {
+        "precision": 0.7665289256198347,
+        "recall": 0.7556008146639511,
+        "f1-score": 0.7610256410256411,
+        "support": 491.0
+      },
+      "High": {
+        "precision": 0.7674418604651163,
+        "recall": 0.7779960707269156,
+        "f1-score": 0.7726829268292683,
+        "support": 509.0
+      },
+      "accuracy": 0.767,
+      "macro avg": {
+        "precision": 0.7669853930424755,
+        "recall": 0.7667984426954333,
+        "f1-score": 0.7668542839274547,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 0.7669936094560831,
+        "recall": 0.767,
+        "f1-score": 0.7669591994996874,
+        "support": 1000.0
+      }
+    }
+  },
+  "input_feature_schema": [
+    "age",
+    "region_type",
+    "preferred_device",
+    "preferred_product_category",
+    "shopping_frequency",
+    "monthly_spending_band",
+    "previous_online_orders_90d",
+    "sessions_last_30_days",
+    "average_session_duration_seconds",
+    "pages_viewed_per_session",
+    "discount_sensitivity",
+    "review_influence",
+    "payment_trust",
+    "delivery_reliability_importance",
+    "return_policy_confidence",
+    "shipping_cost_sensitivity",
+    "website_usability",
+    "payment_options_satisfaction",
+    "brand_loyalty",
+    "cart_abandonment_frequency",
+    "promotion_seen_in_session",
+    "wishlist_usage",
+    "sale_event_type",
+    "product_novelty",
+    "discount_percent_offered"
+  ],
+  "engineered_features": [
+    "engagement_intensity_index",
+    "trust_and_usability_score",
+    "price_promo_affinity_score",
+    "friction_vulnerability_score",
+    "orders_per_session_ratio"
+  ],
+  "transformed_feature_names": [
+    "age",
+    "previous_online_orders_90d",
+    "sessions_last_30_days",
+    "average_session_duration_seconds",
+    "pages_viewed_per_session",
+    "discount_percent_offered",
+    "engagement_intensity_index",
+    "trust_and_usability_score",
+    "price_promo_affinity_score",
+    "friction_vulnerability_score",
+    "orders_per_session_ratio",
+    "discount_sensitivity",
+    "review_influence",
+    "payment_trust",
+    "delivery_reliability_importance",
+    "return_policy_confidence",
+    "shipping_cost_sensitivity",
+    "website_usability",
+    "payment_options_satisfaction",
+    "brand_loyalty",
+    "shopping_frequency",
+    "monthly_spending_band",
+    "cart_abandonment_frequency",
+    "region_type_Urban",
+    "region_type_Semi-Urban",
+    "region_type_Rural",
+    "preferred_device_Desktop",
+    "preferred_device_Tablet",
+    "preferred_product_category_Fashion & Apparel",
+    "preferred_product_category_Home & Kitchen",
+    "preferred_product_category_Beauty & Personal Care",
+    "preferred_product_category_Books & Media",
+    "preferred_product_category_Groceries & Daily Essentials",
+    "sale_event_type_Regular Discount",
+    "sale_event_type_Flash Sale",
+    "sale_event_type_Festival Sale",
+    "product_novelty_Regular Item",
+    "product_novelty_Clearance Item",
+    "promotion_seen_in_session",
+    "wishlist_usage"
+  ],
+  "target_column": "purchase_intention",
+  "target_classes": [
+    "Low",
+    "High"
+  ],
+  "target_encoding": {
+    "Low": 0,
+    "High": 1
+  },
+  "synthetic_data_disclosure": "Model trained and evaluated on 100% synthetic customer profiles generated via a documented probabilistic simulation. Predictions are academic estimates and not empirical facts."
+}

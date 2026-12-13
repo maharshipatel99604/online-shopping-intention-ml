@@ -1,0 +1,41 @@
+feature,lr_coefficient,lr_abs_coefficient,dt_gini_importance,rf_gini_importance
+engagement_intensity_index,0.2248,0.2248,0.0299,0.1009
+pages_viewed_per_session,0.2796,0.2796,0.2873,0.0948
+trust_and_usability_score,0.16,0.16,0.2545,0.0807
+cart_abandonment_frequency,-0.5072,0.5072,0.1516,0.0708
+average_session_duration_seconds,0.1626,0.1626,0.0026,0.063
+sessions_last_30_days,0.2284,0.2284,0.0312,0.0544
+payment_trust,0.2042,0.2042,0.0,0.0507
+discount_percent_offered,0.3804,0.3804,0.0841,0.0483
+shopping_frequency,0.1842,0.1842,0.0948,0.0435
+friction_vulnerability_score,-0.1885,0.1885,0.0093,0.0395
+previous_online_orders_90d,0.1841,0.1841,0.014,0.0389
+return_policy_confidence,0.1253,0.1253,0.0042,0.0341
+orders_per_session_ratio,0.0007,0.0007,0.0032,0.0339
+age,0.0442,0.0442,0.0025,0.0293
+promotion_seen_in_session,0.2623,0.2623,0.0126,0.0208
+website_usability,0.1134,0.1134,0.0,0.0207
+brand_loyalty,0.1702,0.1702,0.0048,0.0186
+price_promo_affinity_score,0.3606,0.3606,0.0093,0.0185
+payment_options_satisfaction,0.0463,0.0463,0.0,0.0158
+monthly_spending_band,0.1452,0.1452,0.0009,0.0153
+shipping_cost_sensitivity,-0.1395,0.1395,0.0,0.0131
+sale_event_type_Festival Sale,0.2555,0.2555,0.0,0.0109
+review_influence,0.1191,0.1191,0.0,0.0104
+discount_sensitivity,-0.1202,0.1202,0.0,0.0097
+wishlist_usage,0.3267,0.3267,0.0,0.0095
+delivery_reliability_importance,0.0433,0.0433,0.0,0.0087
+product_novelty_Regular Item,-0.1511,0.1511,0.0,0.0063
+preferred_device_Desktop,-0.0043,0.0043,0.0031,0.0051
+region_type_Urban,-0.0014,0.0014,0.0,0.0049
+preferred_product_category_Fashion & Apparel,-0.0545,0.0545,0.0,0.0048
+region_type_Semi-Urban,-0.0538,0.0538,0.0,0.0038
+sale_event_type_Regular Discount,0.0238,0.0238,0.0,0.0037
+sale_event_type_Flash Sale,0.1298,0.1298,0.0,0.0032
+product_novelty_Clearance Item,-0.239,0.239,0.0,0.0029
+preferred_product_category_Home & Kitchen,0.0503,0.0503,0.0,0.0024
+preferred_product_category_Beauty & Personal Care,-0.0404,0.0404,0.0,0.0021
+region_type_Rural,0.1066,0.1066,0.0,0.0018
+preferred_device_Tablet,-0.0193,0.0193,0.0,0.0017
+preferred_product_category_Groceries & Daily Essentials,-0.0673,0.0673,0.0,0.0015
+preferred_product_category_Books & Media,0.1055,0.1055,0.0,0.001

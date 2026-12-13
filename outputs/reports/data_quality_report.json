@@ -1,0 +1,393 @@
+{
+  "dimensions": {
+    "rows": 11045,
+    "columns": 27
+  },
+  "column_groups": {
+    "identifier": [
+      "synthetic_customer_id"
+    ],
+    "numerical_continuous_or_count": [
+      "age",
+      "previous_online_orders_90d",
+      "sessions_last_30_days",
+      "average_session_duration_seconds",
+      "pages_viewed_per_session",
+      "discount_percent_offered"
+    ],
+    "ordinal_attitude_ratings": [
+      "discount_sensitivity",
+      "review_influence",
+      "payment_trust",
+      "delivery_reliability_importance",
+      "return_policy_confidence",
+      "shipping_cost_sensitivity",
+      "website_usability",
+      "payment_options_satisfaction",
+      "brand_loyalty"
+    ],
+    "ordinal_categorical": [
+      "shopping_frequency",
+      "monthly_spending_band",
+      "cart_abandonment_frequency"
+    ],
+    "nominal_categorical": [
+      "region_type",
+      "preferred_device",
+      "preferred_product_category",
+      "sale_event_type",
+      "product_novelty"
+    ],
+    "binary": [
+      "promotion_seen_in_session",
+      "wishlist_usage"
+    ],
+    "target": [
+      "purchase_intention"
+    ],
+    "unexpected_columns": [],
+    "missing_expected_columns": []
+  },
+  "duplicates": {
+    "total_rows": 11045,
+    "exact_duplicate_rows": 45,
+    "duplicate_customer_ids": 45,
+    "unique_customer_ids": 11000,
+    "rows_after_deduplication": 11000
+  },
+  "missing_values": {
+    "total_missing_cells": 1143,
+    "rows_with_any_missing": 1085,
+    "columns_with_missing": [
+      {
+        "column": "average_session_duration_seconds",
+        "dtype": "float64",
+        "missing_count": 200,
+        "missing_percentage": 1.8108
+      },
+      {
+        "column": "website_usability",
+        "dtype": "float64",
+        "missing_count": 176,
+        "missing_percentage": 1.5935
+      },
+      {
+        "column": "monthly_spending_band",
+        "dtype": "str",
+        "missing_count": 165,
+        "missing_percentage": 1.4939
+      },
+      {
+        "column": "pages_viewed_per_session",
+        "dtype": "float64",
+        "missing_count": 165,
+        "missing_percentage": 1.4939
+      },
+      {
+        "column": "age",
+        "dtype": "float64",
+        "missing_count": 157,
+        "missing_percentage": 1.4215
+      },
+      {
+        "column": "preferred_device",
+        "dtype": "str",
+        "missing_count": 146,
+        "missing_percentage": 1.3219
+      },
+      {
+        "column": "review_influence",
+        "dtype": "float64",
+        "missing_count": 134,
+        "missing_percentage": 1.2132
+      }
+    ]
+  },
+  "domain_and_range_checks": {
+    "numerical_out_of_range_counts": {
+      "age": 0,
+      "previous_online_orders_90d": 0,
+      "sessions_last_30_days": 0,
+      "average_session_duration_seconds": 0,
+      "pages_viewed_per_session": 0,
+      "discount_percent_offered": 0
+    },
+    "total_numerical_violations": 0,
+    "rating_out_of_scale_counts": {
+      "discount_sensitivity": 0,
+      "review_influence": 0,
+      "payment_trust": 0,
+      "delivery_reliability_importance": 0,
+      "return_policy_confidence": 0,
+      "shipping_cost_sensitivity": 0,
+      "website_usability": 0,
+      "payment_options_satisfaction": 0,
+      "brand_loyalty": 0
+    },
+    "total_rating_violations": 0,
+    "invalid_categorical_levels": {},
+    "total_categorical_columns_with_invalid_levels": 0,
+    "sale_discount_inconsistencies": 0
+  },
+  "target_validation": {
+    "valid": true,
+    "missing_target_count": 0,
+    "observed_classes": [
+      "High",
+      "Low"
+    ],
+    "invalid_classes": [],
+    "class_counts": {
+      "High": 5619,
+      "Low": 5426
+    },
+    "class_percentages": {
+      "High": 50.87,
+      "Low": 49.13
+    }
+  },
+  "variance_checks": {
+    "constant_features": [],
+    "quasi_constant_features": [],
+    "quasi_threshold": 0.99,
+    "top_value_dominance_ratios": {
+      "age": 0.0398,
+      "region_type": 0.3602,
+      "preferred_device": 0.5376,
+      "preferred_product_category": 0.2623,
+      "shopping_frequency": 0.3475,
+      "monthly_spending_band": 0.3894,
+      "previous_online_orders_90d": 0.1138,
+      "sessions_last_30_days": 0.0574,
+      "average_session_duration_seconds": 0.001,
+      "pages_viewed_per_session": 0.0127,
+      "discount_sensitivity": 0.3211,
+      "review_influence": 0.4174,
+      "payment_trust": 0.3363,
+      "delivery_reliability_importance": 0.4229,
+      "return_policy_confidence": 0.3997,
+      "shipping_cost_sensitivity": 0.3274,
+      "website_usability": 0.3971,
+      "payment_options_satisfaction": 0.4118,
+      "brand_loyalty": 0.4645,
+      "cart_abandonment_frequency": 0.3372,
+      "promotion_seen_in_session": 0.679,
+      "wishlist_usage": 0.5044,
+      "sale_event_type": 0.5001,
+      "product_novelty": 0.562,
+      "discount_percent_offered": 0.5001
+    }
+  },
+  "numerical_summary": [
+    {
+      "feature": "age",
+      "count": 10888,
+      "missing": 157,
+      "mean": 45.717,
+      "std": 12.339,
+      "min": 21.0,
+      "q25": 36.0,
+      "median": 44.0,
+      "q75": 53.0,
+      "max": 74.0,
+      "skewness": 0.532,
+      "iqr_outliers_count": 0
+    },
+    {
+      "feature": "previous_online_orders_90d",
+      "count": 11045,
+      "missing": 0,
+      "mean": 5.186,
+      "std": 3.537,
+      "min": 0.0,
+      "q25": 2.0,
+      "median": 5.0,
+      "q75": 7.0,
+      "max": 26.0,
+      "skewness": 0.758,
+      "iqr_outliers_count": 146
+    },
+    {
+      "feature": "sessions_last_30_days",
+      "count": 11045,
+      "missing": 0,
+      "mean": 13.801,
+      "std": 8.168,
+      "min": 1.0,
+      "q25": 7.0,
+      "median": 12.0,
+      "q75": 19.0,
+      "max": 43.0,
+      "skewness": 0.705,
+      "iqr_outliers_count": 34
+    },
+    {
+      "feature": "average_session_duration_seconds",
+      "count": 10845,
+      "missing": 200,
+      "mean": 322.416,
+      "std": 180.026,
+      "min": 25.0,
+      "q25": 194.7,
+      "median": 283.4,
+      "q75": 411.9,
+      "max": 1515.5,
+      "skewness": 1.337,
+      "iqr_outliers_count": 353
+    },
+    {
+      "feature": "pages_viewed_per_session",
+      "count": 10880,
+      "missing": 165,
+      "mean": 7.861,
+      "std": 4.634,
+      "min": 1.0,
+      "q25": 4.4,
+      "median": 6.9,
+      "q75": 10.2,
+      "max": 34.7,
+      "skewness": 1.215,
+      "iqr_outliers_count": 319
+    },
+    {
+      "feature": "discount_percent_offered",
+      "count": 11045,
+      "missing": 0,
+      "mean": 13.599,
+      "std": 17.075,
+      "min": 0.0,
+      "q25": 0.0,
+      "median": 0.0,
+      "q75": 24.0,
+      "max": 60.0,
+      "skewness": 1.022,
+      "iqr_outliers_count": 0
+    },
+    {
+      "feature": "discount_sensitivity",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.33,
+      "std": 1.09,
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.196,
+      "iqr_outliers_count": 559
+    },
+    {
+      "feature": "review_influence",
+      "count": 10911,
+      "missing": 134,
+      "mean": 3.407,
+      "std": 0.84,
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.067,
+      "iqr_outliers_count": 86
+    },
+    {
+      "feature": "payment_trust",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.137,
+      "std": 1.106,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.095,
+      "iqr_outliers_count": 0
+    },
+    {
+      "feature": "delivery_reliability_importance",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.556,
+      "std": 0.792,
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 4.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.08,
+      "iqr_outliers_count": 33
+    },
+    {
+      "feature": "return_policy_confidence",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.051,
+      "std": 0.973,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.041,
+      "iqr_outliers_count": 0
+    },
+    {
+      "feature": "shipping_cost_sensitivity",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.226,
+      "std": 1.106,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.14,
+      "iqr_outliers_count": 0
+    },
+    {
+      "feature": "website_usability",
+      "count": 10869,
+      "missing": 176,
+      "mean": 3.202,
+      "std": 0.949,
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.081,
+      "iqr_outliers_count": 356
+    },
+    {
+      "feature": "payment_options_satisfaction",
+      "count": 11045,
+      "missing": 0,
+      "mean": 3.249,
+      "std": 0.915,
+      "min": 1.0,
+      "q25": 3.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": -0.067,
+      "iqr_outliers_count": 259
+    },
+    {
+      "feature": "brand_loyalty",
+      "count": 11045,
+      "missing": 0,
+      "mean": 2.998,
+      "std": 0.852,
+      "min": 1.0,
+      "q25": 2.0,
+      "median": 3.0,
+      "q75": 4.0,
+      "max": 5.0,
+      "skewness": 0.008,
+      "iqr_outliers_count": 0
+    }
+  ]
+}

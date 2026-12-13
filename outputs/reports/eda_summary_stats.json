@@ -1,0 +1,221 @@
+{
+  "target_distribution": {
+    "counts": {
+      "Low": 5406,
+      "High": 5594
+    },
+    "percentages": {
+      "Low": 49.15,
+      "High": 50.85
+    }
+  },
+  "high_rate_by_shopping_frequency": {
+    "Rarely": 31.18,
+    "Monthly": 44.21,
+    "Bi-Weekly": 59.7,
+    "Weekly": 73.3
+  },
+  "high_rate_by_product_category": {
+    "Electronics": 53.48,
+    "Books & Media": 50.63,
+    "Fashion & Apparel": 50.14,
+    "Home & Kitchen": 50.03,
+    "Groceries & Daily Essentials": 50.0,
+    "Beauty & Personal Care": 49.97
+  },
+  "high_rate_by_device": {
+    "Desktop": 51.87,
+    "Tablet": 51.81,
+    "Mobile": 50.02
+  },
+  "high_rate_by_discount_sensitivity": {
+    "1": 57.01,
+    "2": 55.19,
+    "3": 49.63,
+    "4": 50.81,
+    "5": 46.55
+  },
+  "high_rate_by_review_influence": {
+    "1": 37.21,
+    "2": 40.61,
+    "3": 47.54,
+    "4": 55.19,
+    "5": 64.14
+  },
+  "high_rate_by_payment_trust": {
+    "1": 21.6,
+    "2": 33.26,
+    "3": 48.26,
+    "4": 64.72,
+    "5": 77.3
+  },
+  "high_rate_by_sale_event": {
+    "No Sale": 43.75,
+    "Regular Discount": 50.94,
+    "Flash Sale": 59.98,
+    "Festival Sale": 65.16
+  },
+  "high_rate_by_product_novelty": {
+    "New Arrival": 52.06,
+    "Regular Item": 49.51,
+    "Clearance Item": 53.29
+  },
+  "high_rate_by_discount_band": {
+    "0% (no sale)": 43.75,
+    "1-15%": 48.52,
+    "16-30%": 55.85,
+    "31-45%": 64.13,
+    "46-70%": 69.36
+  },
+  "profiles_by_discount_band": {
+    "0% (no sale)": 5500,
+    "1-15%": 1280,
+    "16-30%": 2222,
+    "31-45%": 1143,
+    "46-70%": 855
+  },
+  "high_rate_by_return_policy_confidence": {
+    "1": 21.05,
+    "2": 33.99,
+    "3": 48.89,
+    "4": 67.07,
+    "5": 82.83
+  },
+  "spearman_correlation_with_target": {
+    "pages_viewed_per_session": 0.3396,
+    "payment_trust": 0.3243,
+    "average_session_duration_seconds": 0.3132,
+    "return_policy_confidence": 0.3109,
+    "website_usability": 0.2788,
+    "sessions_last_30_days": 0.2726,
+    "previous_online_orders_90d": 0.2541,
+    "payment_options_satisfaction": 0.2382,
+    "brand_loyalty": 0.2296,
+    "discount_percent_offered": 0.1715,
+    "review_influence": 0.126,
+    "delivery_reliability_importance": 0.0994,
+    "age": 0.0097,
+    "discount_sensitivity": -0.0477,
+    "shipping_cost_sensitivity": -0.1199
+  },
+  "pearson_numerical_correlations": {
+    "pages_vs_session_duration": 0.8869,
+    "sessions_vs_previous_orders": 0.6863
+  },
+  "categorical_associations": [
+    {
+      "feature": "cart_abandonment_frequency",
+      "chi2": 1137.714,
+      "p_value": 5.0611367017093846e-245,
+      "dof": 4,
+      "cramers_v": 0.3211
+    },
+    {
+      "feature": "shopping_frequency",
+      "chi2": 915.455,
+      "p_value": 3.933725986859524e-198,
+      "dof": 3,
+      "cramers_v": 0.288
+    },
+    {
+      "feature": "promotion_seen_in_session",
+      "chi2": 404.256,
+      "p_value": 6.5226079668395665e-90,
+      "dof": 1,
+      "cramers_v": 0.1915
+    },
+    {
+      "feature": "monthly_spending_band",
+      "chi2": 352.739,
+      "p_value": 3.807903646491168e-76,
+      "dof": 3,
+      "cramers_v": 0.1783
+    },
+    {
+      "feature": "sale_event_type",
+      "chi2": 312.852,
+      "p_value": 1.6446771242469194e-67,
+      "dof": 3,
+      "cramers_v": 0.1678
+    },
+    {
+      "feature": "wishlist_usage",
+      "chi2": 247.517,
+      "p_value": 9.033621428684985e-56,
+      "dof": 1,
+      "cramers_v": 0.1497
+    },
+    {
+      "feature": "region_type",
+      "chi2": 20.125,
+      "p_value": 0.00015992747783395833,
+      "dof": 3,
+      "cramers_v": 0.0395
+    },
+    {
+      "feature": "product_novelty",
+      "chi2": 10.849,
+      "p_value": 0.00440764415123488,
+      "dof": 2,
+      "cramers_v": 0.0284
+    },
+    {
+      "feature": "preferred_product_category",
+      "chi2": 8.666,
+      "p_value": 0.12314337879557939,
+      "dof": 5,
+      "cramers_v": 0.0183
+    },
+    {
+      "feature": "preferred_device",
+      "chi2": 3.693,
+      "p_value": 0.15779847488055465,
+      "dof": 2,
+      "cramers_v": 0.0124
+    }
+  ],
+  "numerical_by_target_mann_whitney": {
+    "pages_viewed_per_session": {
+      "low_median": 5.6,
+      "high_median": 8.5,
+      "low_mean": 6.28,
+      "high_mean": 9.35,
+      "mann_whitney_p": 8.871411762219261e-278
+    },
+    "previous_online_orders_90d": {
+      "low_median": 4.0,
+      "high_median": 6.0,
+      "low_mean": 4.27,
+      "high_mean": 6.07,
+      "mann_whitney_p": 1.6436861914616345e-156
+    },
+    "average_session_duration_seconds": {
+      "low_median": 240.3,
+      "high_median": 335.8,
+      "low_mean": 265.25,
+      "high_mean": 375.88,
+      "mann_whitney_p": 1.1958792042726115e-236
+    },
+    "sessions_last_30_days": {
+      "low_median": 10.0,
+      "high_median": 15.0,
+      "low_mean": 11.54,
+      "high_mean": 15.98,
+      "mann_whitney_p": 8.0566904352705e-180
+    },
+    "age": {
+      "low_median": 44.0,
+      "high_median": 44.0,
+      "low_mean": 45.55,
+      "high_mean": 45.83,
+      "mann_whitney_p": 0.3073721086326152
+    },
+    "discount_percent_offered": {
+      "low_median": 0.0,
+      "high_median": 11.0,
+      "low_mean": 10.54,
+      "high_mean": 16.56,
+      "mann_whitney_p": 2.447379720905332e-72
+    }
+  }
+}

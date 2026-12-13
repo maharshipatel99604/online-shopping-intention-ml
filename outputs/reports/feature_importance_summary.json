@@ -1,0 +1,412 @@
+{
+  "selected_model_for_permutation": "Logistic Regression (Default)",
+  "transformed_feature_importance": [
+    {
+      "feature": "engagement_intensity_index",
+      "lr_coefficient": 0.2248,
+      "lr_abs_coefficient": 0.2248,
+      "dt_gini_importance": 0.0299,
+      "rf_gini_importance": 0.1009
+    },
+    {
+      "feature": "pages_viewed_per_session",
+      "lr_coefficient": 0.2796,
+      "lr_abs_coefficient": 0.2796,
+      "dt_gini_importance": 0.2873,
+      "rf_gini_importance": 0.0948
+    },
+    {
+      "feature": "trust_and_usability_score",
+      "lr_coefficient": 0.16,
+      "lr_abs_coefficient": 0.16,
+      "dt_gini_importance": 0.2545,
+      "rf_gini_importance": 0.0807
+    },
+    {
+      "feature": "cart_abandonment_frequency",
+      "lr_coefficient": -0.5072,
+      "lr_abs_coefficient": 0.5072,
+      "dt_gini_importance": 0.1516,
+      "rf_gini_importance": 0.0708
+    },
+    {
+      "feature": "average_session_duration_seconds",
+      "lr_coefficient": 0.1626,
+      "lr_abs_coefficient": 0.1626,
+      "dt_gini_importance": 0.0026,
+      "rf_gini_importance": 0.063
+    },
+    {
+      "feature": "sessions_last_30_days",
+      "lr_coefficient": 0.2284,
+      "lr_abs_coefficient": 0.2284,
+      "dt_gini_importance": 0.0312,
+      "rf_gini_importance": 0.0544
+    },
+    {
+      "feature": "payment_trust",
+      "lr_coefficient": 0.2042,
+      "lr_abs_coefficient": 0.2042,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0507
+    },
+    {
+      "feature": "discount_percent_offered",
+      "lr_coefficient": 0.3804,
+      "lr_abs_coefficient": 0.3804,
+      "dt_gini_importance": 0.0841,
+      "rf_gini_importance": 0.0483
+    },
+    {
+      "feature": "shopping_frequency",
+      "lr_coefficient": 0.1842,
+      "lr_abs_coefficient": 0.1842,
+      "dt_gini_importance": 0.0948,
+      "rf_gini_importance": 0.0435
+    },
+    {
+      "feature": "friction_vulnerability_score",
+      "lr_coefficient": -0.1885,
+      "lr_abs_coefficient": 0.1885,
+      "dt_gini_importance": 0.0093,
+      "rf_gini_importance": 0.0395
+    },
+    {
+      "feature": "previous_online_orders_90d",
+      "lr_coefficient": 0.1841,
+      "lr_abs_coefficient": 0.1841,
+      "dt_gini_importance": 0.014,
+      "rf_gini_importance": 0.0389
+    },
+    {
+      "feature": "return_policy_confidence",
+      "lr_coefficient": 0.1253,
+      "lr_abs_coefficient": 0.1253,
+      "dt_gini_importance": 0.0042,
+      "rf_gini_importance": 0.0341
+    },
+    {
+      "feature": "orders_per_session_ratio",
+      "lr_coefficient": 0.0007,
+      "lr_abs_coefficient": 0.0007,
+      "dt_gini_importance": 0.0032,
+      "rf_gini_importance": 0.0339
+    },
+    {
+      "feature": "age",
+      "lr_coefficient": 0.0442,
+      "lr_abs_coefficient": 0.0442,
+      "dt_gini_importance": 0.0025,
+      "rf_gini_importance": 0.0293
+    },
+    {
+      "feature": "promotion_seen_in_session",
+      "lr_coefficient": 0.2623,
+      "lr_abs_coefficient": 0.2623,
+      "dt_gini_importance": 0.0126,
+      "rf_gini_importance": 0.0208
+    },
+    {
+      "feature": "website_usability",
+      "lr_coefficient": 0.1134,
+      "lr_abs_coefficient": 0.1134,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0207
+    },
+    {
+      "feature": "brand_loyalty",
+      "lr_coefficient": 0.1702,
+      "lr_abs_coefficient": 0.1702,
+      "dt_gini_importance": 0.0048,
+      "rf_gini_importance": 0.0186
+    },
+    {
+      "feature": "price_promo_affinity_score",
+      "lr_coefficient": 0.3606,
+      "lr_abs_coefficient": 0.3606,
+      "dt_gini_importance": 0.0093,
+      "rf_gini_importance": 0.0185
+    },
+    {
+      "feature": "payment_options_satisfaction",
+      "lr_coefficient": 0.0463,
+      "lr_abs_coefficient": 0.0463,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0158
+    },
+    {
+      "feature": "monthly_spending_band",
+      "lr_coefficient": 0.1452,
+      "lr_abs_coefficient": 0.1452,
+      "dt_gini_importance": 0.0009,
+      "rf_gini_importance": 0.0153
+    },
+    {
+      "feature": "shipping_cost_sensitivity",
+      "lr_coefficient": -0.1395,
+      "lr_abs_coefficient": 0.1395,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0131
+    },
+    {
+      "feature": "sale_event_type_Festival Sale",
+      "lr_coefficient": 0.2555,
+      "lr_abs_coefficient": 0.2555,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0109
+    },
+    {
+      "feature": "review_influence",
+      "lr_coefficient": 0.1191,
+      "lr_abs_coefficient": 0.1191,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0104
+    },
+    {
+      "feature": "discount_sensitivity",
+      "lr_coefficient": -0.1202,
+      "lr_abs_coefficient": 0.1202,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0097
+    },
+    {
+      "feature": "wishlist_usage",
+      "lr_coefficient": 0.3267,
+      "lr_abs_coefficient": 0.3267,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0095
+    },
+    {
+      "feature": "delivery_reliability_importance",
+      "lr_coefficient": 0.0433,
+      "lr_abs_coefficient": 0.0433,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0087
+    },
+    {
+      "feature": "product_novelty_Regular Item",
+      "lr_coefficient": -0.1511,
+      "lr_abs_coefficient": 0.1511,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0063
+    },
+    {
+      "feature": "preferred_device_Desktop",
+      "lr_coefficient": -0.0043,
+      "lr_abs_coefficient": 0.0043,
+      "dt_gini_importance": 0.0031,
+      "rf_gini_importance": 0.0051
+    },
+    {
+      "feature": "region_type_Urban",
+      "lr_coefficient": -0.0014,
+      "lr_abs_coefficient": 0.0014,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0049
+    },
+    {
+      "feature": "preferred_product_category_Fashion & Apparel",
+      "lr_coefficient": -0.0545,
+      "lr_abs_coefficient": 0.0545,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0048
+    },
+    {
+      "feature": "region_type_Semi-Urban",
+      "lr_coefficient": -0.0538,
+      "lr_abs_coefficient": 0.0538,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0038
+    },
+    {
+      "feature": "sale_event_type_Regular Discount",
+      "lr_coefficient": 0.0238,
+      "lr_abs_coefficient": 0.0238,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0037
+    },
+    {
+      "feature": "sale_event_type_Flash Sale",
+      "lr_coefficient": 0.1298,
+      "lr_abs_coefficient": 0.1298,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0032
+    },
+    {
+      "feature": "product_novelty_Clearance Item",
+      "lr_coefficient": -0.239,
+      "lr_abs_coefficient": 0.239,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0029
+    },
+    {
+      "feature": "preferred_product_category_Home & Kitchen",
+      "lr_coefficient": 0.0503,
+      "lr_abs_coefficient": 0.0503,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0024
+    },
+    {
+      "feature": "preferred_product_category_Beauty & Personal Care",
+      "lr_coefficient": -0.0404,
+      "lr_abs_coefficient": 0.0404,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0021
+    },
+    {
+      "feature": "region_type_Rural",
+      "lr_coefficient": 0.1066,
+      "lr_abs_coefficient": 0.1066,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0018
+    },
+    {
+      "feature": "preferred_device_Tablet",
+      "lr_coefficient": -0.0193,
+      "lr_abs_coefficient": 0.0193,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0017
+    },
+    {
+      "feature": "preferred_product_category_Groceries & Daily Essentials",
+      "lr_coefficient": -0.0673,
+      "lr_abs_coefficient": 0.0673,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.0015
+    },
+    {
+      "feature": "preferred_product_category_Books & Media",
+      "lr_coefficient": 0.1055,
+      "lr_abs_coefficient": 0.1055,
+      "dt_gini_importance": 0.0,
+      "rf_gini_importance": 0.001
+    }
+  ],
+  "raw_feature_permutation_importance": [
+    {
+      "raw_feature": "cart_abandonment_frequency",
+      "permutation_f1_drop_mean": 0.0218,
+      "permutation_f1_drop_std": 0.00668
+    },
+    {
+      "raw_feature": "sessions_last_30_days",
+      "permutation_f1_drop_mean": 0.0187,
+      "permutation_f1_drop_std": 0.00396
+    },
+    {
+      "raw_feature": "discount_percent_offered",
+      "permutation_f1_drop_mean": 0.01834,
+      "permutation_f1_drop_std": 0.00778
+    },
+    {
+      "raw_feature": "promotion_seen_in_session",
+      "permutation_f1_drop_mean": 0.01408,
+      "permutation_f1_drop_std": 0.0046
+    },
+    {
+      "raw_feature": "pages_viewed_per_session",
+      "permutation_f1_drop_mean": 0.0139,
+      "permutation_f1_drop_std": 0.00746
+    },
+    {
+      "raw_feature": "shopping_frequency",
+      "permutation_f1_drop_mean": 0.01294,
+      "permutation_f1_drop_std": 0.00167
+    },
+    {
+      "raw_feature": "shipping_cost_sensitivity",
+      "permutation_f1_drop_mean": 0.01021,
+      "permutation_f1_drop_std": 0.00639
+    },
+    {
+      "raw_feature": "previous_online_orders_90d",
+      "permutation_f1_drop_mean": 0.00997,
+      "permutation_f1_drop_std": 0.00361
+    },
+    {
+      "raw_feature": "return_policy_confidence",
+      "permutation_f1_drop_mean": 0.00768,
+      "permutation_f1_drop_std": 0.00759
+    },
+    {
+      "raw_feature": "discount_sensitivity",
+      "permutation_f1_drop_mean": 0.00743,
+      "permutation_f1_drop_std": 0.00401
+    },
+    {
+      "raw_feature": "website_usability",
+      "permutation_f1_drop_mean": 0.00627,
+      "permutation_f1_drop_std": 0.00384
+    },
+    {
+      "raw_feature": "review_influence",
+      "permutation_f1_drop_mean": 0.00623,
+      "permutation_f1_drop_std": 0.00455
+    },
+    {
+      "raw_feature": "wishlist_usage",
+      "permutation_f1_drop_mean": 0.00623,
+      "permutation_f1_drop_std": 0.00331
+    },
+    {
+      "raw_feature": "brand_loyalty",
+      "permutation_f1_drop_mean": 0.00445,
+      "permutation_f1_drop_std": 0.00443
+    },
+    {
+      "raw_feature": "average_session_duration_seconds",
+      "permutation_f1_drop_mean": 0.00345,
+      "permutation_f1_drop_std": 0.0056
+    },
+    {
+      "raw_feature": "monthly_spending_band",
+      "permutation_f1_drop_mean": 0.00331,
+      "permutation_f1_drop_std": 0.00443
+    },
+    {
+      "raw_feature": "payment_options_satisfaction",
+      "permutation_f1_drop_mean": 0.00325,
+      "permutation_f1_drop_std": 0.00294
+    },
+    {
+      "raw_feature": "payment_trust",
+      "permutation_f1_drop_mean": 0.00174,
+      "permutation_f1_drop_std": 0.00501
+    },
+    {
+      "raw_feature": "preferred_device",
+      "permutation_f1_drop_mean": 0.00074,
+      "permutation_f1_drop_std": 0.0008
+    },
+    {
+      "raw_feature": "region_type",
+      "permutation_f1_drop_mean": 0.00056,
+      "permutation_f1_drop_std": 0.00175
+    },
+    {
+      "raw_feature": "product_novelty",
+      "permutation_f1_drop_mean": -0.00019,
+      "permutation_f1_drop_std": 0.00238
+    },
+    {
+      "raw_feature": "age",
+      "permutation_f1_drop_mean": -0.00021,
+      "permutation_f1_drop_std": 0.00186
+    },
+    {
+      "raw_feature": "delivery_reliability_importance",
+      "permutation_f1_drop_mean": -0.00032,
+      "permutation_f1_drop_std": 0.00181
+    },
+    {
+      "raw_feature": "preferred_product_category",
+      "permutation_f1_drop_mean": -0.00106,
+      "permutation_f1_drop_std": 0.00198
+    },
+    {
+      "raw_feature": "sale_event_type",
+      "permutation_f1_drop_mean": -0.00212,
+      "permutation_f1_drop_std": 0.00389
+    }
+  ]
+}
